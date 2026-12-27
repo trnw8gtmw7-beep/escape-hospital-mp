@@ -1,0 +1,16 @@
+{
+  "name": "escape-hospital-multiplayer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free WebSocket room server for Escape Hospital",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
